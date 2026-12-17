@@ -1,12 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Christmas Wishes</title>
-<meta name="description" content="Buy a Christmas card with their name in gold for ₹99. It opens like a wrapped gift. Pay by UPI and get your link instantly.">
-<meta property="og:title" content="A Christmas card for you 🎁">
-<meta property="og:description" content="Tap to unwrap your card.">
+<title>Personalised Christmas Card with Name in Gold – ₹99 | Christmas Wishes</title>
+<meta name="description" content="Send a personalised Christmas e-card with their name in gold. It arrives wrapped in a gold ribbon and opens like a real greeting card. Only ₹99, pay by UPI, get your link instantly and share on WhatsApp.">
+<meta name="keywords" content="christmas card, personalised christmas card, christmas card with name, christmas e-card, online christmas card, christmas greeting card, christmas wishes card, christmas card India, merry christmas card with name">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://yashvithjs07-eng.github.io/christmas-wishes/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yashvithjs07-eng.github.io/christmas-wishes/">
+<meta property="og:site_name" content="Christmas Wishes">
+<meta property="og:image" content="https://yashvithjs07-eng.github.io/christmas-wishes/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Personalised Christmas Card with Name in Gold – ₹99 | Christmas Wishes">
+<meta name="twitter:description" content="Send a personalised Christmas e-card with their name in gold. It arrives wrapped in a gold ribbon and opens like a real greeting card. Only ₹99, pay by UPI, get your link instantly and share on WhatsApp.">
+<meta name="twitter:image" content="https://yashvithjs07-eng.github.io/christmas-wishes/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Personalised Christmas Card with Name in Gold","description":"Send a personalised Christmas e-card with their name in gold. It arrives wrapped in a gold ribbon and opens like a real greeting card. Only ₹99, pay by UPI, get your link instantly and share on WhatsApp.","image":"https://yashvithjs07-eng.github.io/christmas-wishes/og-image.png","brand":{"@type":"Brand","name":"Christmas Wishes"},"offers":{"@type":"Offer","url":"https://yashvithjs07-eng.github.io/christmas-wishes/","price":"99","priceCurrency":"INR","availability":"https://schema.org/InStock"}}
+</script>
+<meta property="og:title" content="A Christmas card with your name in gold 🎁">
+<meta property="og:description" content="Tap to unwrap your card, or make one for someone you love for ₹99.">
 <meta name="theme-color" content="#3d0710">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -137,6 +153,9 @@ button:focus-visible,input:focus-visible,.cover:focus-visible{outline:3px solid 
 .steps li::before{content:counter(s);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#3d0710;font-weight:900;font-size:12px;margin-bottom:6px}
 .steps b{display:block;color:var(--cream)}.steps span{color:#f5d8bd99;font-size:12px}
 .f label small{font-weight:500;color:#f5d8bd99}
+.about{grid-column:1/-1;border-top:1px solid #f3c96933;padding-top:22px;max-width:760px}
+.about h2{margin:0 0 8px;font:600 22px/1.2 "Playfair Display",Georgia,serif;color:var(--gold)}
+.about p{margin:0;color:#f5d8bdcc;font-size:15px}
 .sheet{max-height:92vh;overflow:auto}
 @media(display-mode:standalone){body{padding-top:env(safe-area-inset-top)}}
 
@@ -171,6 +190,10 @@ button:focus-visible,input:focus-visible,.cover:focus-visible{outline:3px solid 
     </form>
   </div>
   <div class="mini" aria-hidden="true"><div class="face inner" id="miniCard"></div></div>
+  <footer class="about">
+    <h2>Personalised Christmas cards online</h2>
+    <p>Christmas Wishes makes a <b>Christmas e-card with their name</b> in shimmering gold. Choose the names and a sign-off like With love or Warm wishes, pay ₹99 by UPI (Google Pay, PhonePe, Paytm) and share the card link on WhatsApp, Instagram or SMS. It opens on any phone or laptop, wrapped in a gold ribbon, like a real greeting card.</p>
+  </footer>
 </section>
 
 <!-- card -->
@@ -349,7 +372,7 @@ function showMaker(){
   $('view').hidden=true;$('bar').hidden=true;$('maker').hidden=false;
   $('fTo').value=st.to==='Emma'?'':st.to;$('fFrom').value=st.to==='Emma'?'':st.from;
   for(const x of $('chips').children)x.setAttribute('aria-pressed',x.dataset.k===st.sign);
-  preview();document.title='Christmas Wishes';
+  preview();document.title='Personalised Christmas Card with Name in Gold – ₹99 | Christmas Wishes';
 }
 let tOpen,tBurst,tZoom;
 function open(){
@@ -449,7 +472,7 @@ $('bInstall').addEventListener('click',async()=>{
 $('iosOk').addEventListener('click',()=>$('iosSheet').hidden=true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of ['paySheet','doneSheet','iosSheet'])$(id).hidden=true;$('scrim').hidden=true}});
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
-  addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+  // offline worker not used in the single-file site
 }
 
 route();
